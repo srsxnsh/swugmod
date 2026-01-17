@@ -1,0 +1,12 @@
+{
+    "id": "swugmod",
+    "name": "The Distant Shore (Alpha build)",
+    "version": "0.0.0",
+    "hide_version": false,
+    "authors": "Occulii, the Swamp Gang community", 
+    "description": "Test builds for the Swug mod.",
+    "requirements": ["regionkit"],
+    "requirements_names": ["RegionKit"],
+    "checksum_override_version": false,
+    "tags": ["Region", "Slugcat", "Campaign"]
+}
